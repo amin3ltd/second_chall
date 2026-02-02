@@ -199,7 +199,7 @@ ffmpeg -i video.mp4 -i lyria_20260202_122531.wav -c:v copy -c:a aac -shortest ou
 
 ### GitHub Repository
 - Local: `second_chall/trp1-ai-artist/`
-- Remote: https://github.com/yourusername/your-repo
+- Remote: https://github.com/amin3ltd/second_chall/tree/main/trp1-ai-artist
 
 ### Generated Files
 - `exports/lyria_20260202_122531.wav` (3.84 MB) - Jazz instrumental
@@ -215,7 +215,7 @@ ffmpeg -i video.mp4 -i lyria_20260202_122531.wav -c:v copy -c:a aac -shortest ou
 - [x] Challenges & Solutions
 - [x] Insights & Learnings
 - [x] YouTube video link: https://youtu.be/B1TtvilUpLU
-- [ ] GitHub repo link (add your remote URL)
+- [x] GitHub repo link: https://github.com/amin3ltd/second_chall/tree/main/trp1-ai-artist
 
 ---
 
